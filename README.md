@@ -6,8 +6,8 @@ Type-94 Shiranui added to AC6 from Project Mikhail. You can play through the ent
 <img width="48%" alt="207A07~1" src="https://github.com/user-attachments/assets/110731f7-ddde-4595-9300-57e1ed508870" />
 <img width="48%" alt="205802~1" src="https://github.com/user-attachments/assets/2469c797-77a7-4ca9-89cc-11cc2885dad1" />
 
-## AI Disclosure 
-AI was used in order to import the model's from Project Mikhail to Armored Core 6. The rest was manual testing done by me. 
+## AI Slop Disclosure 
+AI slop was used in order to import the model's from Project Mikhail to Armored Core 6. The rest was manual testing done by me. 
 
 ### What's Included
 - **4 Shiranui Colour Sets:** **UN** (Blue), **IJA & IJA Resshi** (Grey), **Type-94-1C** (White/Navy), and **Fuji** — Stats were buffed for the TSF (`17,000–18,400 AP`, Anti-Laser Defense, rapid EN recharge, high melee spec).
