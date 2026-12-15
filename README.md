@@ -1,6 +1,6 @@
 # Type-94 Shiranui for Armored Core VI
 
-Type-94 Shiranui added to AC6 from Project Mikhail. You can play through the entire Story Campaign, Arena, and NG+. Every part is added directly to the Parts Shop. No vanilla AC6 parts or enemies are replaced, and no Arena/chapter grinding is needed.
+Type-94 Shiranui added to AC6 from Project Mikhail. You can play through the entire Story Campaign, Arena, and NG+. Every part is added directly to the Parts Shop. No vanilla AC6 parts are replaced, and no Arena/chapter grinding is needed.
 
 ### Screenshots 
 <img width="48%" alt="207A07~1" src="https://github.com/user-attachments/assets/110731f7-ddde-4595-9300-57e1ed508870" />
