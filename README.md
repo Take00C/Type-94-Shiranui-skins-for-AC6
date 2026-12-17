@@ -36,4 +36,4 @@ Type-94 Shiranui added to AC6 from Project Mikhail. You can play through the ent
 - **Manual Reload (KB/M):** Hold `R` + press that weapon's fire button.
 
 ### Credits
-3D models, textures, and weapon sounds from ***Project MIKHAIL: A Muv-Luv War Story*** by **aNCHOR Inc. / Fuzz Inc.** Free non-commercial fan mod only.
+3D models, textures, and weapon sounds from ***Project MIKHAIL: A Muv-Luv War Story*** by **aNCHOR Inc. / Fuzz Inc.** Free fan mod.
