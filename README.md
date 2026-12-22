@@ -33,7 +33,6 @@ Type-94 Shiranui added to AC6 from Project Mikhail. You can play through the ent
 - **Already Beat the Game / Unlocked Everything?** Copy your `AC60000.sl2` in `%AppData%\ArmoredCore6\<YourSteamID>\` to your Alt Save filename (`AC60000.mod` / `.alt` for Alt Saves, or `Shiranui.sl2` for `me3`). Every Shiranui part & weapon will appear **immediately in `PART SHOP -> BUY` for `10 COAM`**, and your existing **Weapon Bay**, completed missions, Replay Mission, OS Tuning, and vanilla parts stay **100% intact**!
 - **Starting a Brand-New Save?** Finish Mission 1 (*Illegal Entry*) to enter the Garage — all Shiranui items are already unlocked in `PART SHOP -> BUY` for `10 COAM`, and **`OS TUNING -> WEAPON BAY` is unlocked early for `0` OST Chips (free, no Arena required)**.
 - **Equipping the Back Katana:** With **Weapon Bay** unlocked, leave **`L-ARM UNIT` on `(NOTHING)`**, equip **`TYPE-74 LONG SWORD` in `L-BACK UNIT`**, and press **`Q` / `LB`** in battle to draw or sheathe!
-- **Manual Reload (KB/M):** Hold `R` + press that weapon's fire button.
 
 ### Credits
-3D models, textures, and weapon sounds from ***Project MIKHAIL: A Muv-Luv War Story*** by **aNCHOR Inc. / Fuzz Inc.** Free fan mod.
+3D models, textures, and weapon sounds from ***Project MIKHAIL: A Muv-Luv War Story*** by **aNCHOR Inc. / Fuzz Inc.** 
